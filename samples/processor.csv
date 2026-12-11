@@ -1,0 +1,5 @@
+source,record_id,provider,reference,currency,amount_minor,booked_on
+processor,P1,fictional-pay,R1,INR,10000,2026-01-02
+processor,P2,fictional-pay,R2,INR,24000,2026-01-02
+processor,P4,fictional-pay,R4,INR,7000,2026-01-02
+processor,P5,fictional-pay,R4,INR,7000,2026-01-02

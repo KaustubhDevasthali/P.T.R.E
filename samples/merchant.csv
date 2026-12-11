@@ -1,0 +1,5 @@
+source,record_id,provider,reference,currency,amount_minor,booked_on
+merchant,M1,fictional-pay,R1,INR,10000,2026-01-01
+merchant,M2,fictional-pay,R2,INR,25000,2026-01-01
+merchant,M3,fictional-pay,R3,INR,5000,2026-01-01
+merchant,M4,fictional-pay,R4,INR,7000,2026-01-01
